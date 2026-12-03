@@ -18,7 +18,17 @@
 
 ## スクリーンショット
 
-（準備中）
+ファイル整理を声で頼んでいるところ（削除の前に確認を取ります）
+
+![ファイル整理の確認](screenshot-file-clean.png)
+
+声で頼んだ表を CSV に保存したところ
+
+![CSV保存](screenshot-csv-tool.png)
+
+ゴミ箱からファイルを戻す相談をしているところ
+
+![ゴミ箱から戻す](screenshot-trash-restore.png)
 
 ## サンプル
 
